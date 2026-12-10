@@ -498,6 +498,7 @@ section { padding: 72px 0; }
 
 .news-date {
   flex-shrink: 0;
+  min-width: 6em;
   font-size: 0.82rem;
   color: var(--muted);
   padding-top: 3px;
@@ -537,7 +538,8 @@ section { padding: 72px 0; }
 .news-links li { font-size: 0.85rem; line-height: 1.5; }
 .news-links .src {
   display: inline-block;
-  min-width: 68px;
+  min-width: 80px;
+  margin-right: 6px;
   color: var(--muted);
   font-weight: 600;
   font-size: 0.78rem;
